@@ -36,9 +36,9 @@ Projects in frontend development, backend engineering, cloud infrastructure, and
 
 ## 🔐 Cybersecurity
 
-| Project | What it does |
-| --- | --- |
-| [Bug Bounty Lab](https://github.com/Evansnave1/Penetration_testing/tree/main/bug-bounty) | DVWA assessment case study covering web application findings and remediation. |
-| [Polymorphic](https://github.com/Evans-portfolio/Polymorphic) | Go cryptography lab covering authenticated encryption, key agreement, and signatures. |
-| [Encrypt-o-matic](https://github.com/Evans-portfolio/encryption) | C# command-line lab for authenticated file and folder encryption and recovery. |
-| [Binary Fusion Lab](https://github.com/Evans-portfolio/binary) | Python Mach-O header inspector and sample launcher for macOS. |
+| Project | Language | What it does |
+| --- | --- | --- |
+| [Bug Bounty Lab](https://github.com/Evansnave1/Penetration_testing/tree/main/bug-bounty) | ![Markdown](https://img.shields.io/badge/Markdown-333333?style=flat-square&logo=markdown&logoColor=white) | DVWA assessment case study covering web application findings and remediation. |
+| [Polymorphic](https://github.com/Evans-portfolio/Polymorphic) | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) | Go cryptography lab covering authenticated encryption, key agreement, and signatures. |
+| [Encrypt-o-matic](https://github.com/Evans-portfolio/encryption) | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) | C# command-line lab for authenticated file and folder encryption and recovery. |
+| [Binary Fusion Lab](https://github.com/Evans-portfolio/binary) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Python Mach-O header inspector and sample launcher for macOS. |
