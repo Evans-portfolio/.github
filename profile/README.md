@@ -1,6 +1,12 @@
 # 🛠️ Evans’s Portfolio
 
-Projects in frontend development, backend engineering, cloud infrastructure, and cybersecurity.
+I build web applications and cloud infrastructure, with hands-on work in application security.
+
+## Featured projects
+
+- **Match-Me** · TypeScript, Prisma, PostgreSQL. A full-stack matching app with recommendations and real-time chat. The API testing guide shows how to check profile visibility, email privacy, and access controls. [Repository](https://github.com/Evans-portfolio/match-app) · [API testing guide](https://github.com/Evans-portfolio/match-app/blob/HEAD/API-TESTING.md)
+- **Voyager** · Terraform, Azure, Kubernetes, Argo CD. An Azure migration project with infrastructure as code and GitOps deployment. The project documents the architecture, test and production environments, and deployment troubleshooting. [Repository and architecture](https://github.com/Evans-portfolio/voyager)
+- **Bug Bounty Lab** · Web application security. A DVWA assessment in an isolated lab, with findings on authentication, SQL injection, and file uploads. The case study explains the impact and fixes for each finding. [Case study](https://github.com/Evansnave1/Penetration_testing/tree/main/bug-bounty)
 
 ## 🖥️ Frontend
 
@@ -20,7 +26,7 @@ Projects in frontend development, backend engineering, cloud infrastructure, and
 | Project | What it does |
 | --- | --- |
 | [Match App](https://github.com/Evans-portfolio/match-app) | Dating app built with TypeScript, Prisma, and PostgreSQL. |
-| [Cars](https://github.com/Evans-portfolio/cars) | Cars API written in Go. |
+| [Cars](https://github.com/Evans-portfolio/cars) | Go web app backed by a Node.js and Express API. |
 
 ## ☁️ DevOps
 
