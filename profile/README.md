@@ -1,22 +1,44 @@
-# 🛠️Evans portfolio
+# 🛠️ Evans’s Portfolio
+
+Projects in frontend development, backend engineering, cloud infrastructure, and cybersecurity.
 
 ## 🖥️ Frontend
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-- [arena-pingpong-game](https://github.com/Evans-portfolio/arena-pingpong-game) — JS game, canvas & DOM manipulation
-- [react-concept-framework](https://github.com/Evans-portfolio/react-concept-framework) — React concepts sandbox
+| Project | What it does |
+| --- | --- |
+| [Arena Ping Pong](https://github.com/Evans-portfolio/arena-pingpong-game) | JavaScript game built with Canvas and DOM manipulation. |
+| [React Concept Framework](https://github.com/Evans-portfolio/react-concept-framework) | Sandbox for exploring React concepts. |
 
 ## ⚙️ Backend
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-- [match-app](https://github.com/Evans-portfolio/match-app) — TypeScript + Prisma + PostgreSQL dating app
-- [cars](https://github.com/Evans-portfolio/cars) — Go API
+
+| Project | What it does |
+| --- | --- |
+| [Match App](https://github.com/Evans-portfolio/match-app) | Dating app built with TypeScript, Prisma, and PostgreSQL. |
+| [Cars](https://github.com/Evans-portfolio/cars) | Cars API written in Go. |
 
 ## ☁️ DevOps
+
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-- [cloud-migration-platform](https://github.com/Evans-portfolio/voyager) — Terraform/HCL infra
-- [git-operation](https://github.com/Evans-portfolio/gitops-galaxy) — GitOps pipeline setup
-- [cluster-operation](https://github.com/Evans-portfolio/cluster-chronicles) — Kubernetes cluster work
-- [cloud cost_operation](https://github.com/Evans-portfolio/cloud-cartographer.git) — calculation how really cloud operation and deployment cost
+
+| Project | What it does |
+| --- | --- |
+| [Voyager](https://github.com/Evans-portfolio/voyager) | Cloud migration infrastructure defined with Terraform and HCL. |
+| [GitOps Galaxy](https://github.com/Evans-portfolio/gitops-galaxy) | GitOps pipeline setup. |
+| [Cluster Chronicles](https://github.com/Evans-portfolio/cluster-chronicles) | Kubernetes cluster operations. |
+| [Cloud Cartographer](https://github.com/Evans-portfolio/cloud-cartographer) | Estimates cloud deployment and operating costs. |
+
+## 🔐 Cybersecurity
+
+| Project | What it does |
+| --- | --- |
+| [Bug Bounty Lab](https://github.com/Evansnave1/Penetration_testing/tree/main/bug-bounty) | DVWA assessment case study covering web application findings and remediation. |
+| [Polymorphic](https://github.com/Evans-portfolio/Polymorphic) | Go cryptography lab covering authenticated encryption, key agreement, and signatures. |
+| [Encrypt-o-matic](https://github.com/Evans-portfolio/encryption) | C# command-line lab for authenticated file and folder encryption and recovery. |
+| [Binary Fusion Lab](https://github.com/Evans-portfolio/binary) | Python Mach-O header inspector and sample launcher for macOS. |
