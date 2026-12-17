@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="325" viewBox="0 0 1200 325">
+<title>Software Developer | Full-Stack, Cloud &amp; Security</title>
+<defs>
+<linearGradient id="night" x2="1" y2=".3"><stop stop-color="#080d1c"/><stop offset="1" stop-color="#141737"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#76acff"/><stop offset="1" stop-color="#a98eff"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#595f9b"/></pattern>
+</defs>
+<rect width="1200" height="325" rx="24" fill="url(#night)"/>
+<g font-family="Arial, sans-serif" fill="#f7f8ff">
+<text x="65" y="83" font-size="23" letter-spacing="4" fill="#adb9ff" font-weight="bold">BASED IN NORWAY</text>
+<text x="60" y="182" font-size="87" letter-spacing="-3" font-weight="bold">Hi, I’m <tspan fill="url(#ink)">Evans.</tspan></text>
+<text x="64" y="248" font-size="25" font-weight="bold">Software Developer <tspan fill="#a98eff">|</tspan> Full-Stack, Cloud &amp; Security</text>
+</g>
+<circle cx="894" cy="163" r="152" fill="#39317c"/>
+<path fill="url(#dots)" d="M642 26h121v76H642zM1040 16h133v105h-133z"/>
+<rect x="711" y="44" width="412" height="237" rx="17" fill="#101522" stroke="#535983" stroke-width="2"/>
+<path d="M711 92h412" stroke="#31394e" stroke-width="2"/>
+<circle cx="740" cy="69" r="6" fill="#be8054"/><circle cx="760" cy="69" r="6" fill="#e4bc8b"/><circle cx="780" cy="69" r="6" fill="#86b8d5"/>
+<g font-family="monospace" font-size="25" fill="#e2e7f5">
+<text x="739" y="133"><tspan fill="#9ac5ec">const</tspan> evans = {</text>
+<text x="769" y="172">home: <tspan fill="#e2ab7c">'Norway'</tspan>,</text>
+<text x="769" y="211">focus: <tspan fill="#e2ab7c">'software'</tspan></text>
+<text x="739" y="250">};</text></g></svg>
