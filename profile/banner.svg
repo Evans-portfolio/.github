@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+<title id="title">Evans — Full-stack developer based in Norway</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".35"><stop stop-color="#08152d"/><stop offset=".5" stop-color="#12234c"/><stop offset="1" stop-color="#4545a5"/></linearGradient>
+ <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#88f6ed"/><stop offset="1" stop-color="#6194f7"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#395ba1"/><stop offset="1" stop-color="#101f40"/></linearGradient>
+ <clipPath id="frame"><rect width="1200" height="340" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="340" fill="url(#sky)"/>
+<g fill="none" stroke="#8ebcff" opacity=".27"><circle cx="974" cy="166" r="128"/><circle cx="974" cy="166" r="145"/><circle cx="974" cy="166" r="162"/></g>
+<circle cx="974" cy="166" r="107" fill="url(#ice)"/>
+<path fill="#5968c6" d="M580 289L738 147 796 191 904 104 1039 198 1121 123 1200 190V340H580Z"/>
+<path fill="#b1dafe" d="M842 154L904 104 977 155 927 136 915 144 899 124 883 147 881 137Z"/>
+<path fill="#253f80" d="M621 310L814 162 868 210 910 180 1018 254 1200 115V340H621Z"/>
+<path fill="#152956" d="M845 264L1088 86 1200 201V340H845Z"/>
+<path fill="#779eef" d="M975 169L1088 86 1140 139 1095 114 1069 163 1074 119 1047 151 1044 139Z"/>
+<path fill="url(#sea)" d="M652 257H1200V340H652Z"/>
+<path fill="#0c1c38" d="M423 340L690 196 832 247 946 265 792 278 860 293 690 340ZM1200 171L1076 241 995 258 1116 273 1056 291 1200 320Z"/>
+<path stroke="#7adbe7" stroke-width="3" opacity=".67" d="M946 269h65m-91 10h105m-71 10h43m-89 12h67m9 0h32m-65 13h76"/>
+<g fill="#cefaff"><circle cx="680" cy="74" r="3"/><circle cx="793" cy="107" r="2"/><circle cx="761" cy="45" r="2"/><circle cx="1160" cy="52" r="3"/><path d="M828 47l2 10 10 2-10 2-2 10-2-10-10-2 10-2Z"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="66" y="75" fill="#87ede4" font-size="26" font-weight="bold" letter-spacing="5">NORWAY</text>
+<text x="59" y="195" fill="#fff" font-size="128" font-weight="bold" letter-spacing="-5">Evans<tspan fill="#87ede4">.</tspan></text>
+<text x="64" y="261" fill="#e0ecff" font-size="44">Full-stack developer</text>
+</g></g></svg>

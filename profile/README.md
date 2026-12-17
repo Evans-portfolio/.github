@@ -1,56 +1,74 @@
-# 🛠️ Evans’s Portfolio
+![Evans — Full-stack developer based in Norway](https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/banner.svg)
 
-I build web applications and cloud infrastructure, with hands-on work in application security.
+I build web applications with Go and TypeScript. My projects explore how to keep live displays in sync, rank recommendations and deploy services on Kubernetes.
 
-## Featured projects
+[Applications](#applications) · [Cloud and DevOps](#cloud-and-devops) · [Security](#security)
 
-| [BookForum](https://github.com/Evans-portfolio/bookforum) | [RaceStream Control](https://github.com/Evans-portfolio/RaceStream-Control) |
-| --- | --- |
-| [![Book discussions grouped by category](https://raw.githubusercontent.com/Evans-portfolio/bookforum/main/screenshots/forum.png)](https://github.com/Evans-portfolio/bookforum) | [![Race leaderboard with lap times and gaps](https://raw.githubusercontent.com/Evans-portfolio/RaceStream-Control/main/screenshots/results.png)](https://github.com/Evans-portfolio/RaceStream-Control) |
-| **Go · SQLite** | **Node.js · Express · Socket.IO** |
-| Readers browse discussions by category, post reviews and vote on replies. | Race staff record laps and control flags while spectators follow live standings. |
+## Applications
 
-- **Match-Me** · TypeScript, Prisma, PostgreSQL. A full-stack matching app with recommendations and real-time chat. The API testing guide shows how to check profile visibility, email privacy, and access controls. [Repository](https://github.com/Evans-portfolio/match-app) · [API testing guide](https://github.com/Evans-portfolio/match-app/blob/HEAD/API-TESTING.md)
-- **Voyager** · Terraform, Azure, Kubernetes, Argo CD. An Azure migration project with infrastructure as code and GitOps deployment. The project documents the architecture, test and production environments, and deployment troubleshooting. [Repository and architecture](https://github.com/Evans-portfolio/voyager)
-- **Bug Bounty Lab** · Web application security. A DVWA assessment in an isolated lab, with findings on authentication, SQL injection, and file uploads. The case study explains the impact and fixes for each finding. [Case study](https://github.com/Evansnave1/Penetration_testing/tree/main/bug-bounty)
+### [RaceStream Control](https://github.com/Evans-portfolio/RaceStream-Control)
 
-## 🖥️ Frontend
+**Node.js · Express · Socket.IO**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+Race officials record laps and change flags from separate screens. Socket.IO sends updates to the public leaderboard so spectators can follow the gaps between drivers.
 
-| Project | What it does |
-| --- | --- |
-| [Arena Ping Pong](https://github.com/Evans-portfolio/arena-pingpong-game)<br>[![Four-player game](https://raw.githubusercontent.com/Evans-portfolio/arena-pingpong-game/main/screenshots/arena-06-live-gameplay.webp)](https://github.com/Evans-portfolio/arena-pingpong-game) | Four-player JavaScript game with private rooms and real-time updates over WebSockets. |
-| [React Concept Framework](https://github.com/Evans-portfolio/react-concept-framework) | Sandbox for exploring React concepts. |
+[![RaceStream leaderboard showing four drivers, lap times and gaps](https://raw.githubusercontent.com/Evans-portfolio/RaceStream-Control/main/screenshots/results.png)](https://github.com/Evans-portfolio/RaceStream-Control)
 
-## ⚙️ Backend
+### [Match-Me](https://github.com/Evans-portfolio/match-app)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+**React · TypeScript · Prisma · PostgreSQL**
 
-| Project | What it does |
-| --- | --- |
-| [Match App](https://github.com/Evans-portfolio/match-app)<br>[![Match-Me recommendations](https://raw.githubusercontent.com/Evans-portfolio/match-app/main/docs/recommendations.png)](https://github.com/Evans-portfolio/match-app) | Dating app built with TypeScript, Prisma, and PostgreSQL. |
-| [Cars](https://github.com/Evans-portfolio/cars)<br>[![Cars selected for comparison](https://raw.githubusercontent.com/Evans-portfolio/cars/main/screenshots/catalog.png)](https://github.com/Evans-portfolio/cars) | Go web app backed by a Node.js and Express API. |
+Match-Me scores each person against the other’s preferences and averages both scores. The [API testing guide](https://github.com/Evans-portfolio/match-app/blob/main/API-TESTING.md) covers profile visibility and access controls.
 
-## ☁️ DevOps
+[![Match-Me discovery screen with three suggested profiles](https://raw.githubusercontent.com/Evans-portfolio/match-app/main/docs/recommendations.png)](https://github.com/Evans-portfolio/match-app)
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+### [Arena Ping Pong](https://github.com/Evans-portfolio/arena-pingpong-game)
 
-| Project | What it does |
-| --- | --- |
-| [Voyager](https://github.com/Evans-portfolio/voyager) | Cloud migration infrastructure defined with Terraform and HCL. |
-| [GitOps Galaxy](https://github.com/Evans-portfolio/gitops-galaxy) | GitOps pipeline setup. |
-| [Cluster Chronicles](https://github.com/Evans-portfolio/cluster-chronicles) | Kubernetes cluster operations. |
-| [Cloud Cartographer](https://github.com/Evans-portfolio/cloud-cartographer) | Estimates cloud deployment and operating costs. |
+**JavaScript · Node.js · WebSockets**
 
-## 🔐 Cybersecurity
+Up to four players join a private room and defend their side of the arena. WebSockets keep paddle movements in sync as players compete to be the last one standing.
 
-| Project | Language | What it does |
-| --- | --- | --- |
-| [Bug Bounty Lab](https://github.com/Evansnave1/Penetration_testing/tree/main/bug-bounty) | ![Markdown](https://img.shields.io/badge/Markdown-333333?style=flat-square&logo=markdown&logoColor=white) | DVWA assessment case study covering web application findings and remediation. |
-| [Polymorphic](https://github.com/Evans-portfolio/Polymorphic) | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) | Go cryptography lab covering authenticated encryption, key agreement, and signatures. |
-| [Encrypt-o-matic](https://github.com/Evans-portfolio/encryption) | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) | C# command-line lab for authenticated file and folder encryption and recovery. |
-| [Binary Fusion Lab](https://github.com/Evans-portfolio/binary) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Python Mach-O header inspector and sample launcher for macOS. |
+[![A four-player Arena Ping Pong match in progress](https://raw.githubusercontent.com/Evans-portfolio/arena-pingpong-game/main/screenshots/arena-06-live-gameplay.webp)](https://github.com/Evans-portfolio/arena-pingpong-game)
+
+### [BookForum](https://github.com/Evans-portfolio/bookforum)
+
+**Go · SQLite · HTML templates**
+
+Readers browse discussions by category, post reviews and vote on replies. Go renders each thread from posts, comments and votes stored in SQLite.
+
+[![BookForum categories and recent reader discussions](https://raw.githubusercontent.com/Evans-portfolio/bookforum/main/screenshots/forum.png)](https://github.com/Evans-portfolio/bookforum)
+
+### [Cars Viewer](https://github.com/Evans-portfolio/cars)
+
+**Go · Node.js · Express**
+
+Drivers can filter models and compare specifications side by side. A Go server fetches vehicle data from an Express API and keeps selections in a browser cookie.
+
+[![Cars Viewer comparing three sedans by engine, power and drivetrain](https://raw.githubusercontent.com/Evans-portfolio/cars/main/screenshots/compare.png)](https://github.com/Evans-portfolio/cars)
+
+**More frontend work** · [React Concept Framework](https://github.com/Evans-portfolio/react-concept-framework) explores virtual DOM rendering, state and routing in JavaScript.
+
+## Cloud and DevOps
+
+**[Voyager](https://github.com/Evans-portfolio/voyager)** documents an Azure migration using Terraform, Kubernetes and Argo CD. The project covers separate test and production environments and deployment troubleshooting.
+
+- [GitOps Galaxy](https://github.com/Evans-portfolio/gitops-galaxy) — GitOps deployment pipelines
+- [Cluster Chronicles](https://github.com/Evans-portfolio/cluster-chronicles) — Kubernetes cluster operations
+- [Cloud Cartographer](https://github.com/Evans-portfolio/cloud-cartographer) — cloud deployment and operating cost estimates
+
+## Security
+
+My [Bug Bounty Lab case study](https://github.com/Evansnave1/Penetration_testing/tree/main/bug-bounty) documents authentication, SQL injection and file upload issues in an isolated DVWA lab. It explains the impact of each finding and how to fix it.
+
+[Explore the penetration testing repository](https://github.com/Evans-portfolio/Penetration_testing)
+
+<details>
+<summary>More security labs</summary>
+
+- **Polymorphic** — authenticated encryption, key agreement and signatures in Go
+- **Encrypt-o-matic** — file and folder encryption and recovery in C#
+- **Binary Fusion Lab** — Mach-O header inspection in Python
+
+</details>
+
+[Back to applications ↑](#applications)
