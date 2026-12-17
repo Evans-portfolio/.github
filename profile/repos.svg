@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226" height="54" viewBox="0 0 226 54">
+<defs><linearGradient id="v" x2="1" y2=".5"><stop stop-color="#548cff"/><stop offset="1" stop-color="#ac6aff"/></linearGradient>
+<linearGradient id="night"><stop stop-color="#080d1c"/><stop offset="1" stop-color="#16183b"/></linearGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#afaaff" opacity=".42"/></pattern></defs>
+<g font-family="Arial, sans-serif" fill="#f5f5ff"><rect x="1" y="1" width="224" height="52" rx="15" fill="#111931" stroke="#9288ff"/><text x="113.0" y="35" font-size="21" font-weight="bold" text-anchor="middle">All repositories ↗</text></g></svg>

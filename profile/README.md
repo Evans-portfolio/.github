@@ -1,27 +1,29 @@
-![Evans — Software Developer | Full-Stack, Cloud & Security](https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/evans.svg)
+![Hi, I’m Evans. Software Developer | Full-Stack, Cloud & Security. Based in Norway.](https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/welcome.svg)
 
-**Software Developer | Full-Stack, Cloud & Security**
+[![View projects](https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/work.svg)](#featured-projects) [![All repositories](https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/repos.svg)](https://github.com/orgs/Evans-portfolio/repositories)
 
-Hi, I’m Evans, a software developer based in Norway. I build web applications, work with cloud infrastructure and explore how to make software more secure.
+## About me
 
-[Selected work](#selected-work) · [Cloud projects](#cloud-projects) · [Security](#security)
+I’m a software developer based in Norway. I build web apps that bring people together, from a four-player game to a live scoreboard for race fans. I also work on [cloud deployments](#cloud-projects) and [application security](#security).
 
-![Frontend — React, JavaScript, HTML and CSS. Backend — Go, TypeScript, Node.js and SQL. Cloud — Azure, Terraform, Kubernetes and GitOps. Security — web testing and cryptography.](https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/skills.svg)
+## My skills
 
-## Selected work
+![JavaScript, TypeScript, React, Go, Node.js, Azure, Terraform and security](https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/toolkit.svg)
+
+## Featured projects
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/RaceStream-Control"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/race.svg" alt="RaceStream leaderboard showing four drivers, lap times and gaps" width="520"><br><strong>RaceStream Control</strong></a><br>Follow lap times and live standings.</td>
-<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/match-app"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/match.svg" alt="Match-Me discovery screen with three suggested profiles" width="520"><br><strong>Match-Me</strong></a><br>Meet people with shared interests.</td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/RaceStream-Control"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-race.svg" alt="RaceStream Control — Follow lap times and live standings. View source" width="520"></a></td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/match-app"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-match.svg" alt="Match-Me — Meet people with shared interests. View source" width="520"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/arena-pingpong-game"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/arena.svg" alt="A four-player Arena Ping Pong match in progress" width="520"><br><strong>Arena Ping Pong</strong></a><br>Play a four-way match with friends.</td>
-<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/bookforum"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/books.svg" alt="BookForum categories and recent reader discussions" width="520"><br><strong>BookForum</strong></a><br>Share reviews and discover books.</td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/arena-pingpong-game"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-arena.svg" alt="Arena Ping Pong — Play a four-way match with friends. View source" width="520"></a></td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/bookforum"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-books.svg" alt="BookForum — Share reviews and discover books. View source" width="520"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/cars"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/cars.svg" alt="Cars Viewer comparing three sedans by engine, power and drivetrain" width="520"><br><strong>Cars Viewer</strong></a><br>Compare car models side by side.</td>
-<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/react-concept-framework"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/react.svg" alt="Diagram of a page update" width="520"><br><strong>React Concept Framework</strong></a><br>Explore how a page updates.</td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/cars"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-cars.svg" alt="Cars Viewer — Compare car models side by side. View source" width="520"></a></td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/react-concept-framework"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-react.svg" alt="React Concept Framework — Explore how a page updates. View source" width="520"></a></td>
 </tr>
 </table>
 
@@ -39,4 +41,4 @@ My [security case study](https://github.com/Evansnave1/Penetration_testing/tree/
 
 [Testing notes](https://github.com/Evans-portfolio/Penetration_testing) · [Polymorphic](https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/polymorphic) · [Encrypt-o-matic](https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/encrypt-o-matic) · [Binary Fusion Lab](https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/binary-fusion)
 
-[Back to selected work ↑](#selected-work)
+[Back to featured projects ↑](#featured-projects)

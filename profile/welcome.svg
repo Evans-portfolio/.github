@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="380" viewBox="0 0 1200 380">
+<defs><linearGradient id="v" x2="1" y2=".5"><stop stop-color="#548cff"/><stop offset="1" stop-color="#ac6aff"/></linearGradient>
+<linearGradient id="night"><stop stop-color="#080d1c"/><stop offset="1" stop-color="#16183b"/></linearGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#afaaff" opacity=".42"/></pattern></defs>
+<g font-family="Arial, sans-serif" fill="#f5f5ff"><rect width="1200" height="380" rx="28" fill="url(#night)"/>
+<circle cx="923" cy="187" r="176" fill="url(#v)"/>
+<ellipse cx="923" cy="187" rx="257" ry="112" transform="rotate(-32 923 187)" fill="none" stroke="#8983ff" opacity=".55" stroke-width="2"/>
+<path fill="url(#dots)" d="M1065 23h112v98h-112zM678 244h113v112H678z"/>
+<text x="63" y="79" fill="#bdadff" font-weight="bold" font-size="23" letter-spacing="4">BASED IN NORWAY</text>
+<text x="57" y="177" font-weight="bold" font-size="91" letter-spacing="-4">Hi, I’m <tspan fill="url(#v)">Evans.</tspan></text>
+<text x="61" y="246" font-weight="bold" font-size="51">Software Developer</text>
+<text x="63" y="302" fill="#b5bfff" font-size="36">Full-Stack, Cloud &amp; Security</text>
+<rect x="723" y="87" width="421" height="236" rx="22" fill="#050918" opacity=".38"/>
+<rect x="713" y="72" width="421" height="236" rx="20" fill="#0c1225" stroke="#7476b4" stroke-width="2"/>
+<path d="M713 121H1134" stroke="#323b55"/>
+<circle cx="742" cy="97" r="6" fill="#ed9272"/><circle cx="763" cy="97" r="6" fill="#e7b673"/><circle cx="784" cy="97" r="6" fill="#78cfbf"/>
+<g font-family="monospace" font-size="24"><text x="952" y="104" font-size="19" fill="#a7b7de">evans.ts</text>
+<text x="741" y="164"><tspan fill="#c397ff">const</tspan> evans = {</text>
+<text x="771" y="202">builds: <tspan fill="#efba90">'web apps'</tspan>,</text>
+<text x="771" y="240">tools: <tspan fill="#efba90">['Go', 'TS']</tspan></text>
+<text x="741" y="278">};</text><rect x="782" y="257" width="11" height="24" fill="#9378ff"/></g></g></svg>
