@@ -62,13 +62,10 @@ My [Bug Bounty Lab case study](https://github.com/Evansnave1/Penetration_testing
 
 [Explore the penetration testing repository](https://github.com/Evans-portfolio/Penetration_testing)
 
-<details>
-<summary>More security labs</summary>
+### Security labs
 
-- **Polymorphic** — authenticated encryption, key agreement and signatures in Go
-- **Encrypt-o-matic** — file and folder encryption and recovery in C#
-- **Binary Fusion Lab** — Mach-O header inspection in Python
-
-</details>
+- [Polymorphic](https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/polymorphic) — authenticated encryption, key agreement and signatures in Go, with tests
+- [Encrypt-o-matic](https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/encrypt-o-matic) — C# cipher demo with round-trip and tamper checks
+- [Binary Fusion Lab](https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/binary-fusion) — Python Mach-O header inspector with two C examples
 
 [Back to applications ↑](#applications)
