@@ -31,14 +31,28 @@ I’m a software developer based in Norway. I build web apps that bring people t
 
 ## Cloud projects
 
-In [Voyager](https://github.com/Evans-portfolio/voyager), I explored moving an application to Azure and keeping test and production environments separate.
-
-[Deployment workflows](https://github.com/Evans-portfolio/gitops-galaxy) · [Managing clusters](https://github.com/Evans-portfolio/cluster-chronicles) · [Estimating costs](https://github.com/Evans-portfolio/cloud-cartographer)
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/Evans-portfolio/voyager"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-voyager.svg" alt="Voyager — Move a full-stack app to Azure. Azure · Terraform" width="520"></a></td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/gitops-galaxy"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-galaxy.svg" alt="GitOps Galaxy — Deploy across three environments. Argo CD · Jenkins" width="520"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Evans-portfolio/cluster-chronicles"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-clusters.svg" alt="Cluster Chronicles — Run a web app on Kubernetes. Kubernetes · Minikube" width="520"></a></td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/cloud-cartographer"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-costs.svg" alt="Cloud Cartographer — Compare cloud migration costs. Cost analysis" width="520"></a></td>
+</tr>
+</table>
 
 ## Security
 
-My [security case study](https://github.com/Evansnave1/Penetration_testing/tree/main/bug-bounty) shows how I tested a practice website, what went wrong and how to fix it.
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/Evansnave1/Penetration_testing/tree/main/bug-bounty"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-bounty.svg" alt="Bug Bounty Lab — Review web risks and how to fix them. Web security · DVWA" width="520"></a></td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/polymorphic"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-poly.svg" alt="Polymorphic — Test key exchange and signatures. Go · Cryptography" width="520"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/encrypt-o-matic"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-cipher.svg" alt="Encrypt-o-matic — Detect changes to encrypted data. C# · .NET" width="520"></a></td>
+<td width="50%"><a href="https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/binary-fusion"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/card-binary.svg" alt="Binary Fusion Lab — Inspect macOS executable headers. Python · Mach-O" width="520"></a></td>
+</tr>
+</table>
 
-[Testing notes](https://github.com/Evans-portfolio/Penetration_testing) · [Polymorphic](https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/polymorphic) · [Encrypt-o-matic](https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/encrypt-o-matic) · [Binary Fusion Lab](https://github.com/Evans-portfolio/Evans-portfolio/tree/main/security/binary-fusion)
-
-[Back to featured projects ↑](#featured-projects)
+[Bug Bounty Lab testing notes](https://github.com/Evans-portfolio/Penetration_testing) · [Back to featured projects ↑](#featured-projects)
