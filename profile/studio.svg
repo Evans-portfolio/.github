@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<title>Hi, I’m Evans. I build for the web.</title>
+<defs>
+<pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fce1bc" opacity=".22"/></pattern>
+<path id="spark" d="M0-24Q2-2 17 0Q2 2 0 24Q-2 2-17 0Q-2-2 0-24" fill="#ffdfae"/>
+</defs>
+<rect width="1200" height="440" rx="23" fill="#38241f"/>
+<rect x="14" y="14" width="1172" height="412" rx="14" fill="none" stroke="#996949" stroke-width="2"/>
+<circle cx="915" cy="216" r="174" fill="#b86640"/>
+<circle cx="915" cy="216" r="174" fill="url(#dots)"/>
+<g stroke="#251b19" stroke-width="6" stroke-linejoin="round">
+<ellipse cx="912" cy="366" rx="226" ry="16" fill="#251b19"/>
+<path d="M812 92L864 71H1052Q1067 71 1067 88V270L1017 300H812Z" fill="#b38a65"/>
+<rect x="800" y="89" width="229" height="213" rx="17" fill="#f1d4a3"/>
+<rect x="819" y="108" width="191" height="144" rx="16" fill="#a17b5d"/>
+<rect x="826" y="116" width="177" height="130" rx="22" fill="#34566a"/>
+<g fill="#b6dfec" stroke="none"><ellipse cx="890" cy="166" rx="7" ry="13"/><ellipse cx="938" cy="166" rx="7" ry="13"/></g>
+<path d="M883 194Q915 228 946 194" fill="none" stroke="#b6dfec" stroke-width="8" stroke-linecap="round"/>
+<path d="M927 275H1004M1041 123V173M1053 117V167"/>
+<circle cx="834" cy="275" r="6" fill="#bd6944" stroke-width="3"/>
+<path d="M793 303H1028L990 345H743Z" fill="#f0d6ac"/>
+<path d="M743 345H990L1028 303V323L991 364H743Z" fill="#bb906f"/>
+<path d="M780 331H988M794 317H1002" stroke="#725447" stroke-width="7" stroke-dasharray="14 5"/>
+<path d="M1108 293Q1157 281 1137 317Q1128 329 1106 328" fill="none" stroke="#96baca" stroke-width="12"/>
+<path d="M1047 280H1119L1112 348Q1083 361 1054 348Z" fill="#8db2c4"/>
+<ellipse cx="1083" cy="280" rx="36" ry="8" fill="#543329" stroke="#bcd3d9"/>
+<path d="M1082 256C1059 239 1100 234 1081 211" fill="none" stroke="#f4d7ae" stroke-linecap="round"/>
+</g>
+<use href="#spark" x="752" y="120"/><use href="#spark" x="1110" y="95"/><use href="#spark" x="717" y="243"/>
+<g font-family="Arial, sans-serif" fill="#f7e2c3">
+<text x="72" y="112" font-size="24" letter-spacing="5" font-weight="bold" fill="#aecfdb">DEVELOPER IN NORWAY</text>
+<text x="65" y="230" font-family="Georgia, serif" font-weight="bold" font-size="97" letter-spacing="-4">Hi, I’m <tspan fill="#aecfdb">Evans.</tspan></text>
+<text x="71" y="305" font-size="49" letter-spacing="-1">I build for the web.</text>
+<path stroke="#c77b52" stroke-width="5" d="M74 353H208"/><path stroke="#aecfdb" stroke-width="5" d="M216 353H264"/>
+</g></svg>
