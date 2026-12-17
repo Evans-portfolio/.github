@@ -1,4 +1,4 @@
-![Hi, I’m Evans. I’m a developer in Norway and I build for the web.](https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/studio.svg)
+![Hi, I’m Evans. I’m a developer in Norway and I build for the web.](https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/intro.svg)
 
 [Selected work](#selected-work)　·　[Cloud projects](#cloud-projects)　·　[Security](#security)
 
@@ -6,39 +6,20 @@ I like building things people can use together, from a game for four friends to 
 
 ## Selected work
 
-### [RaceStream Control](https://github.com/Evans-portfolio/RaceStream-Control)
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/RaceStream-Control"><img src="https://raw.githubusercontent.com/Evans-portfolio/RaceStream-Control/main/screenshots/results.png" alt="RaceStream leaderboard showing four drivers, lap times and gaps" width="360"><br><strong>RaceStream Control</strong></a><br>Follow lap times and live standings.</td>
+<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/match-app"><img src="https://raw.githubusercontent.com/Evans-portfolio/match-app/main/docs/recommendations.png" alt="Match-Me discovery screen with three suggested profiles" width="360"><br><strong>Match-Me</strong></a><br>Meet people with shared interests.</td>
+<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/arena-pingpong-game"><img src="https://raw.githubusercontent.com/Evans-portfolio/arena-pingpong-game/main/screenshots/arena-06-live-gameplay.webp" alt="A four-player Arena Ping Pong match in progress" width="360"><br><strong>Arena Ping Pong</strong></a><br>Play a four-way match with friends.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/bookforum"><img src="https://raw.githubusercontent.com/Evans-portfolio/bookforum/main/screenshots/forum.png" alt="BookForum categories and recent reader discussions" width="360"><br><strong>BookForum</strong></a><br>Share reviews and discover books.</td>
+<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/cars"><img src="https://raw.githubusercontent.com/Evans-portfolio/cars/main/screenshots/compare.png" alt="Cars Viewer comparing three sedans by engine, power and drivetrain" width="360"><br><strong>Cars Viewer</strong></a><br>Compare car models side by side.</td>
+<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/react-concept-framework"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/framework.svg" alt="Diagram of a page update" width="360"><br><strong>React Concept Framework</strong></a><br>Explore how a page updates.</td>
+</tr>
+</table>
 
-Race officials record laps and wave digital flags. Spectators see the standings change as drivers cross the line.
-
-[![RaceStream leaderboard showing four drivers, lap times and gaps](https://raw.githubusercontent.com/Evans-portfolio/RaceStream-Control/main/screenshots/results.png)](https://github.com/Evans-portfolio/RaceStream-Control)
-
-### [Match-Me](https://github.com/Evans-portfolio/match-app)
-
-Find people nearby who share your interests. Suggestions take both people’s preferences into account. [See how I test profile privacy](https://github.com/Evans-portfolio/match-app/blob/main/API-TESTING.md).
-
-[![Match-Me discovery screen with three suggested profiles](https://raw.githubusercontent.com/Evans-portfolio/match-app/main/docs/recommendations.png)](https://github.com/Evans-portfolio/match-app)
-
-### [Arena Ping Pong](https://github.com/Evans-portfolio/arena-pingpong-game)
-
-Invite three friends to a private game. Each player guards one side of the arena, and the last player standing wins.
-
-[![A four-player Arena Ping Pong match in progress](https://raw.githubusercontent.com/Evans-portfolio/arena-pingpong-game/main/screenshots/arena-06-live-gameplay.webp)](https://github.com/Evans-portfolio/arena-pingpong-game)
-
-### [BookForum](https://github.com/Evans-portfolio/bookforum)
-
-A place for readers to swap recommendations, review books and join discussions by genre.
-
-[![BookForum categories and recent reader discussions](https://raw.githubusercontent.com/Evans-portfolio/bookforum/main/screenshots/forum.png)](https://github.com/Evans-portfolio/bookforum)
-
-### [Cars Viewer](https://github.com/Evans-portfolio/cars)
-
-Pick a few cars and compare their engines, power and drivetrains side by side.
-
-[![Cars Viewer comparing three sedans by engine, power and drivetrain](https://raw.githubusercontent.com/Evans-portfolio/cars/main/screenshots/compare.png)](https://github.com/Evans-portfolio/cars)
-
-## How I work
-
-I use Go and TypeScript for web apps and React for interfaces. I also built a [small JavaScript framework](https://github.com/Evans-portfolio/react-concept-framework) to learn how a page updates when its data changes.
+I build with Go, TypeScript and React. [See how I test privacy in Match-Me](https://github.com/Evans-portfolio/match-app/blob/main/API-TESTING.md).
 
 ## Cloud projects
 
