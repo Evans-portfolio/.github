@@ -8,14 +8,16 @@ I like building things people can use together, from a game for four friends to 
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/RaceStream-Control"><img src="https://raw.githubusercontent.com/Evans-portfolio/RaceStream-Control/main/screenshots/results.png" alt="RaceStream leaderboard showing four drivers, lap times and gaps" width="360"><br><strong>RaceStream Control</strong></a><br>Follow lap times and live standings.</td>
-<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/match-app"><img src="https://raw.githubusercontent.com/Evans-portfolio/match-app/main/docs/recommendations.png" alt="Match-Me discovery screen with three suggested profiles" width="360"><br><strong>Match-Me</strong></a><br>Meet people with shared interests.</td>
-<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/arena-pingpong-game"><img src="https://raw.githubusercontent.com/Evans-portfolio/arena-pingpong-game/main/screenshots/arena-06-live-gameplay.webp" alt="A four-player Arena Ping Pong match in progress" width="360"><br><strong>Arena Ping Pong</strong></a><br>Play a four-way match with friends.</td>
+<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/RaceStream-Control"><img src="https://raw.githubusercontent.com/Evans-portfolio/RaceStream-Control/main/screenshots/results.png" alt="RaceStream leaderboard showing four drivers, lap times and gaps" width="520"><br><strong>RaceStream Control</strong></a><br>Follow lap times and live standings.</td>
+<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/match-app"><img src="https://raw.githubusercontent.com/Evans-portfolio/match-app/main/docs/recommendations.png" alt="Match-Me discovery screen with three suggested profiles" width="520"><br><strong>Match-Me</strong></a><br>Meet people with shared interests.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/bookforum"><img src="https://raw.githubusercontent.com/Evans-portfolio/bookforum/main/screenshots/forum.png" alt="BookForum categories and recent reader discussions" width="360"><br><strong>BookForum</strong></a><br>Share reviews and discover books.</td>
-<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/cars"><img src="https://raw.githubusercontent.com/Evans-portfolio/cars/main/screenshots/compare.png" alt="Cars Viewer comparing three sedans by engine, power and drivetrain" width="360"><br><strong>Cars Viewer</strong></a><br>Compare car models side by side.</td>
-<td width="33%" valign="top"><a href="https://github.com/Evans-portfolio/react-concept-framework"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/framework.svg" alt="Diagram of a page update" width="360"><br><strong>React Concept Framework</strong></a><br>Explore how a page updates.</td>
+<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/arena-pingpong-game"><img src="https://raw.githubusercontent.com/Evans-portfolio/arena-pingpong-game/main/screenshots/arena-06-live-gameplay.webp" alt="A four-player Arena Ping Pong match in progress" width="520"><br><strong>Arena Ping Pong</strong></a><br>Play a four-way match with friends.</td>
+<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/bookforum"><img src="https://raw.githubusercontent.com/Evans-portfolio/bookforum/main/screenshots/forum.png" alt="BookForum categories and recent reader discussions" width="520"><br><strong>BookForum</strong></a><br>Share reviews and discover books.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/cars"><img src="https://raw.githubusercontent.com/Evans-portfolio/cars/main/screenshots/compare.png" alt="Cars Viewer comparing three sedans by engine, power and drivetrain" width="520"><br><strong>Cars Viewer</strong></a><br>Compare car models side by side.</td>
+<td width="50%" valign="top"><a href="https://github.com/Evans-portfolio/react-concept-framework"><img src="https://raw.githubusercontent.com/Evans-portfolio/.github/main/profile/framework.svg" alt="Diagram of a page update" width="520"><br><strong>React Concept Framework</strong></a><br>Explore how a page updates.</td>
 </tr>
 </table>
 
